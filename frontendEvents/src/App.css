@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* Basic site styles (kept minimal; layout and components use Tailwind utilities) */
+
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.brand-title{font-weight:700}
+.brand-sub{font-size:0.75rem;color:#777}
+
+.btn-primary{background:linear-gradient(90deg,#e76f61,#f3b56b);color:#fff;padding:0.6rem 1rem;border-radius:999px;border:0;cursor:pointer;font-weight:600}
+.btn-ghost{display:inline-block;padding:0.5rem 1rem;border-radius:999px;border:1px solid rgba(0,0,0,0.12);color:#333;background:transparent;margin-left:0.75rem}
+
+/* Footer adjustments */
+/* .site-footer{background:#fff;padding:2rem 0;border-top:1px solid #eee}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+
+@media (max-width:800px){
+  .main-nav{display:none}
+  .footer-inner{flex-direction:column;text-align:center}
+} */
+ */
